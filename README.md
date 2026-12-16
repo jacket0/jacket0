@@ -1,5 +1,5 @@
 ## Hi there 👋
-[Resume (PDF)](Mikhail_Vakhrushev_CV.pdf)
+[Resume (PDF)](Mikhail_Vakhrushev_Game_Designer_Plumeria.pdf)
 <!--
 **jacket0/jacket0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
